@@ -1,6 +1,6 @@
 cask "t-duobar" do
-  version "1.15.2,44"
-  sha256 "80b4da7411a207c7943c974078e33c780304307fdf8c01786c365cc351183860"
+  version "1.16.0,45"
+  sha256 "812015e815d279b30b9a35df13b023b36183c1fe4cd5824479ea1d0060c5a033"
 
   url "https://github.com/squazaryu/T-DuoBar/releases/download/v#{version.before_comma}/T-DuoBar-#{version.before_comma}.dmg?build=#{version.after_comma}"
   name "T-DuoBar"
