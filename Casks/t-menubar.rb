@@ -1,6 +1,6 @@
 cask "t-menubar" do
-  version "0.4.0,21"
-  sha256 "6a0b6d2edf1175accd77ea306e49f48a456e97d0671232898ebe7d08b4e7bb61"
+  version "0.7.3,28"
+  sha256 "40a0ae44d4e34fb2bb073dda446ddb3266922e6cafd771b4438156ff7280ef7d"
 
   url "https://github.com/squazaryu/t-menubar/releases/download/v#{version.csv.first}-build.#{version.csv.second}/T-MenuBar-#{version.csv.first}-build.#{version.csv.second}.dmg"
   name "T-MenuBar"
@@ -12,7 +12,7 @@ cask "t-menubar" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: :sonoma
+  depends_on macos: :golden_gate
 
   app "T-MenuBar.app"
 
